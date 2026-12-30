@@ -3,15 +3,14 @@ import java.util.Scanner;
 public class Program {
 
     public static void main(String[] args) {
-        Scanner scanner = new Scanner(System.in);
-
         int result = 0;
-        while (!scanner.hasNext("42")) {
-            if (isPrime(sumOfDigits(scanner.nextInt()))) {
-                result += 1;
+        try (Scanner scanner = new Scanner(System.in)) {
+            while (!scanner.hasNext("42")) {
+                if (isPrime(sumOfDigits(scanner.nextInt()))) {
+                    result += 1;
+                }
             }
         }
-        scanner.close();
         System.out.printf("Count of coffee-request : %d\n", result);
     }
 

@@ -3,9 +3,10 @@ import java.util.Scanner;
 public class Program {
 
     public static void main(String[] args) {
-        Scanner scanner = new Scanner(System.in);
-        int number = scanner.nextInt();
-        scanner.close();
+        int number;
+        try (Scanner scanner = new Scanner(System.in)) {
+            number = scanner.nextInt();
+        }
 
         if (number < 2) {
             System.err.println("IllegalArgument");
