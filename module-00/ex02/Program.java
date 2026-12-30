@@ -6,8 +6,8 @@ public class Program {
         Scanner scanner = new Scanner(System.in);
 
         int result = 0;
-        for (int nbr = scanner.nextInt(); nbr != 42; nbr = scanner.nextInt()) {
-            if (isPrime(sumOfDigits(nbr))) {
+        while (!scanner.hasNext("42")) {
+            if (isPrime(sumOfDigits(scanner.nextInt()))) {
                 result += 1;
             }
         }
