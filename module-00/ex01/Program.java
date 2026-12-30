@@ -8,7 +8,7 @@ public class Program {
         scanner.close();
 
         if (number < 2) {
-            System.out.println("IllegalArgument");
+            System.err.println("IllegalArgument");
             return;
         }
 
