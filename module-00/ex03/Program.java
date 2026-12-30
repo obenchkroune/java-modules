@@ -36,7 +36,7 @@ public class Program {
                 printBar(grade);
             }
         } catch (NoSuchElementException _) {
-            System.out.println("IllegalArgument");
+            System.err.println("IllegalArgument");
             System.exit(-1);
         }
     }
