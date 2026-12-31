@@ -53,7 +53,9 @@ public class Program {
 
         for (int i = 0; i < 5; i++) {
             int curr = scanner.nextInt();
-            grade = grade < curr ? grade : curr;
+            if (curr < grade) {
+                grade = curr;
+            }
         }
         return grade;
     }
